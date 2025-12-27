@@ -1,0 +1,149 @@
+.dark-container {
+    background-color: black;
+    color: white;
+}
+
+.research-section-header h3 {
+    font-family: "straight-regular";
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.research-section-header p {
+    font-family: "straight-regular";
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.research-section-body-text-cont button,
+.research-section-video-overlay button,
+.research-section-header button {
+    border-color: white;
+    color: white;
+    margin: 0;
+}
+
+.research-section-header .card-container {
+    margin-top: 64px;
+    gap: 2.25rem;
+    padding-bottom: 40px;
+}
+
+.research-section-body {
+    padding: 64px 0;
+}
+
+.research-section-body .logo {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.research-section-body .logo p {
+    font-family: "straight-regular";
+    font-size: 1.5rem;
+}
+
+.research-section-body .logo p span {
+    font-weight: 100;
+    text-transform: capitalize;
+}
+
+.research-section-body-text {
+    font-size: 3.25rem;
+    font-family: "curved";
+    text-align: center;
+}
+
+.research-section-body-video-cont {
+    width: 100%;
+    height: 220px;
+    background-color: plum;
+    margin-top: 48px;
+    margin-bottom: 40px;
+    position: relative;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.research-section-body-video-cont video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.research-section-video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(3px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.research-section-body-text-cont p {
+    font-size: 1.35rem;
+    font-family: 'straight-medium';
+    font-weight: 500;
+    color: white;
+    text-align: center;
+}
+
+.research-section-body-text-cont button {
+    margin: 0 auto;
+    margin-top: 24px;
+}
+
+.research-section-initiatives {
+    margin-top: 96px;
+}
+
+.research-section-initiatives h3 {
+    margin-bottom: 12px;
+    font-size: 1.4rem;
+    font-family: 'straight-medium';
+    font-weight: 500;
+    color: white;
+}
+
+@media only screen and (min-width: 768px) {
+    .dark-container {
+        padding-top: 96px !important;
+    }
+    .research-section-header-text-cont {
+        width: 50%;
+    }
+    .research-section-header p {
+        font-size: 2.25rem;
+        margin-bottom: 16px;
+    }
+    .research-section-header .card-container {
+        gap: 16px !important;
+    }
+    .research-section-body-text {
+        width: 55%;
+        font-size: 110px;
+        margin: 0 auto;
+        line-height: 100%;
+    }
+    .research-section-body-video-cont {
+        width: 75%;
+        margin: 0 auto;
+        margin-top: 48px;
+        height: 550px;
+    }
+    .research-section-body-text-cont p {
+        margin: 0 auto;
+        width: 75%;
+        font-size: 2.25rem;
+        margin-top: 80px;
+    }
+    .research-section-initiatives {
+        margin-top: 192px;
+    }
+}

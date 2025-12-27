@@ -1,0 +1,261 @@
+    @font-face {
+        font-family: 'straight-bold';
+        src: url(assets/fonts/straight.woff2);
+    }
+    
+    @font-face {
+        font-family: 'straight-medium';
+        src: url(assets/fonts/straight-m.woff2);
+    }
+    
+    @font-face {
+        font-family: 'straight-regular';
+        src: url(assets/fonts/straight-r.woff2);
+    }
+    
+    @font-face {
+        font-family: 'curved';
+        src: url(assets/fonts/curved.otf);
+    }
+    
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    
+    body {
+        height: 100vh;
+    }
+    
+    header {
+        padding: 16px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: absolute;
+        width: 100% !important;
+        z-index: 1 !important;
+    }
+    
+    .logo p {
+        font-size: 1.45rem;
+        font-family: 'straight-bold';
+        font-weight: 700;
+        color: white;
+    }
+    
+    nav {
+        /* display: none; */
+        position: fixed;
+        z-index: 999 !important;
+        height: 100%;
+        width: 100%;
+        left: 100%;
+        top: 0;
+        padding: 20px;
+        background-color: white;
+        transition: all 0.5s ease-in-out;
+    }
+    
+    nav ul {
+        list-style-type: none;
+        margin-top: 60px;
+    }
+    
+    nav ul li {
+        font-family: "straight-medium";
+        font-size: 16px;
+        font-weight: 400;
+        margin-bottom: 16px;
+    }
+    
+    nav ul li a {
+        display: block;
+        font-family: "curved";
+        font-size: 42px;
+        font-weight: 400;
+        line-height: .96;
+        letter-spacing: -1.4px;
+        text-decoration: none;
+        color: black;
+        padding-bottom: 12px;
+        border-bottom: 1px solid #e5e7eb;
+    }
+    
+    .hero-content-text-button {
+        width: 100%;
+        color: white;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        border-radius: 36px;
+        margin-top: 16px;
+        font-size: 16px;
+        font-weight: 600;
+    }
+    
+    .hero-container {
+        height: 75%;
+        width: 100%;
+        position: relative;
+        top: 0;
+        left: 0;
+        z-index: 0;
+    }
+    
+    .hero-container .hero-content,
+    .hero-container .hero-content video {
+        height: 100%;
+        width: 100%;
+    }
+    
+    .hero-container .hero-content video {
+        object-fit: cover;
+    }
+    
+    .hero-content-text {
+        position: absolute;
+        bottom: 20px;
+        left: 20px;
+    }
+    
+    .hero-content-text-title {
+        font-family: "straight-bold";
+        font-size: 11px;
+        font-weight: 450;
+        text-transform: uppercase;
+        line-height: 1.3;
+        color: white;
+        margin-bottom: 1rem;
+    }
+    
+    .hero-content-text-links div a {
+        color: rgba(255, 255, 255, 0.7);
+        font-family: "curved";
+        font-size: 42px;
+        font-weight: 400;
+        line-height: .96;
+        letter-spacing: -1.4px;
+        text-decoration: none;
+    }
+    
+    .hero-content-text-links div a:hover {
+        color: white;
+    }
+    
+    .hero-content-text-links {
+        margin-bottom: 1.25rem;
+    }
+    
+    .hero-content-text-description {
+        margin-bottom: 1.25rem;
+    }
+    
+    .hero-content-text-description div {
+        font-family: "straight-medium";
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 1.5;
+        letter-spacing: -0.16px;
+        color: white;
+    }
+    
+    .hero-content-text-button a {
+        background-color: white;
+        color: #444;
+        text-decoration: none;
+        padding: 10px 20px;
+        border-radius: 36px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        justify-content: space-between;
+        width: fit-content;
+        font-family: "straight-medium";
+    }
+    
+    .hero-content-text-button a:hover .hero-content-text-button a p {
+        text-decoration: underline !important;
+    }
+    
+    .nav-content-text-button {
+        font-family: "straight-medium";
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 1.5;
+        letter-spacing: -0.16px;
+        background-color: black;
+        width: 100%;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 36px;
+    }
+    
+    .hero-content-text-button a img {
+        height: 12px !important;
+    }
+    
+    .mobile-nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .dark-logo p {
+        color: black !important;
+    }
+    
+    @media only screen and (min-width: 768px) {
+        .hero-container {
+            height: 100%;
+        }
+        .hero-content-text-links div a {
+            font-size: 88px !important;
+        }
+        header {
+            padding: 20px !important;
+        }
+        .hamburger-menu {
+            display: none;
+        }
+        nav {
+            padding: 0 !important;
+            position: static;
+            width: 60%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: transparent !important;
+        }
+        nav ul {
+            display: flex;
+            align-items: center;
+            margin-top: 0;
+            gap: 28px;
+        }
+        nav li {
+            margin-bottom: 0 !important;
+        }
+        nav li a {
+            font-size: 12px !important;
+            font-family: "straight-medium" !important;
+            font-weight: 600 !important;
+            color: white !important;
+            padding-bottom: 0 !important;
+            border-bottom: none !important;
+            letter-spacing: 0 !important;
+            text-transform: uppercase;
+        }
+        .mobile-nav {
+            display: none;
+        }
+        .nav-content-text-button {
+            width: fit-content;
+            border: none;
+            background-color: transparent;
+            border: 2px solid white;
+            font-size: 14px;
+            padding: 6px 16px;
+        }
+    }

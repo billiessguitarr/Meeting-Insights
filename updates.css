@@ -1,0 +1,182 @@
+footer.container,
+section.container {
+    padding: 64px 20px;
+}
+
+.updates-section-top h1 {
+    font-size: 2.5rem;
+    font-weight: 400;
+    width: 100%;
+    text-align: center;
+}
+
+.updates-section-top p {
+    font-size: 1rem;
+    font-weight: 400;
+    font-family: "straight-medium";
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.updates-section-top button {
+    font-size: 1rem;
+    font-weight: 400;
+    font-family: "straight-medium";
+    width: fit-content;
+    padding: 10px 20px;
+    border-radius: 36px;
+    color: black;
+    background-color: transparent;
+    border: 2px solid black;
+    display: block;
+    margin: 0 auto;
+    margin-top: 24px;
+}
+
+
+/* News Section Start */
+
+.updates-section-middle {
+    margin-top: 40px;
+}
+
+.updates-section-middle h3 {
+    font-size: 1.25rem;
+    font-weight: 400;
+    font-family: "straight-medium";
+    width: 100%;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.card-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.card {
+    width: 100%;
+}
+
+.card-image-cont {
+    height: 264px;
+    width: 100%;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.card-image-cont img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    transition: all 6s ease;
+}
+
+.card-image-cont img:hover {
+    transform: scale(1.15);
+}
+
+.card-body-cont {
+    padding: 12px 0px;
+}
+
+.card-title {
+    font-size: 1.35rem;
+    font-weight: 400;
+    font-family: "straight-medium";
+    width: 100%;
+    text-align: left;
+    margin-bottom: 8px;
+}
+
+.card-description {
+    font-size: 0.85rem;
+    font-weight: 400;
+    font-family: "straight-medium";
+    width: 100%;
+    text-align: left;
+}
+
+
+/* News Section End */
+
+
+/* Latest Update Section Start */
+
+.updates-section-bottom {
+    margin-top: 40px;
+    padding: 40px;
+    background-color: #e4e6e7;
+}
+
+.updates-section-bottom-left h6 {
+    font-family: "straight-regular";
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #000;
+    text-transform: uppercase;
+}
+
+.updates-section-bottom-left p {
+    font-family: "straight-medium";
+    font-size: 1.35rem;
+    font-weight: 400;
+    color: #000;
+}
+
+.research-section-body-text-cont button,
+.research-section-video-overlay button,
+.research-section-header button,
+.updates-section-bottom-right button {
+    font-size: 1rem;
+    font-weight: 400;
+    font-family: "straight-medium";
+    width: fit-content;
+    padding: 10px 20px;
+    border-radius: 36px;
+    color: black;
+    background-color: transparent;
+    border: 2px solid black;
+    display: block;
+    margin: 0 auto;
+    margin-top: 24px;
+}
+
+.hide-on-mobile {
+    display: none;
+}
+
+
+/* Latest Update Section End */
+
+@media only screen and (min-width: 768px) {
+    section.container {
+        padding: 64px 108px;
+    }
+    .hide-on-mobile {
+        display: block;
+    }
+    .updates-section-top h1 {
+        font-size: 5.1rem;
+    }
+    .updates-section-top button {
+        font-size: 0.8rem;
+    }
+    .card-container {
+        flex-direction: row;
+    }
+    .card {
+        width: calc(100% / 3);
+    }
+    .updates-section-middle h3 {
+        font-size: 2.25rem;
+    }
+    .updates-section-bottom {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
